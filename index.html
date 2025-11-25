@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    <div class="container flex justify-end p-3 space-x-5 text-sm items-center">
+        <a class="hover:underline" href="#">Gmail</a>
+        <a class="hover:underline" href="#">Images</a>
+        <div class="p-2 hover:bg-slate-200 hover:rounded-full">
+            <svg  class="w-5 h-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M4 2C5.10457 2 6 2.89543 6 4C6 5.10457 5.10457 6 4 6C2.89543 6 2 5.10457 2 4C2 2.89543 2.89543 2 4 2ZM12 2C13.1046 2 14 2.89543 14 4C14 5.10457 13.1046 6 12 6C10.8954 6 10 5.10457 10 4C10 2.89543 10.8954 2 12 2ZM22 4C22 2.89543 21.1046 2 20 2C18.8954 2 18 2.89543 18 4C18 5.10457 18.8954 6 20 6C21.1046 6 22 5.10457 22 4ZM4 10C5.10457 10 6 10.8954 6 12C6 13.1046 5.10457 14 4 14C2.89543 14 2 13.1046 2 12C2 10.8954 2.89543 10 4 10ZM14 12C14 10.8954 13.1046 10 12 10C10.8954 10 10 10.8954 10 12C10 13.1046 10.8954 14 12 14C13.1046 14 14 13.1046 14 12ZM20 10C21.1046 10 22 10.8954 22 12C22 13.1046 21.1046 14 20 14C18.8954 14 18 13.1046 18 12C18 10.8954 18.8954 10 20 10ZM6 20C6 18.8954 5.10457 18 4 18C2.89543 18 2 18.8954 2 20C2 21.1046 2.89543 22 4 22C5.10457 22 6 21.1046 6 20ZM12 18C13.1046 18 14 18.8954 14 20C14 21.1046 13.1046 22 12 22C10.8954 22 10 21.1046 10 20C10 18.8954 10.8954 18 12 18ZM22 20C22 18.8954 21.1046 18 20 18C18.8954 18 18 18.8954 18 20C18 21.1046 18.8954 22 20 22C21.1046 22 22 21.1046 22 20Z" fill="#000000"/>
+            </svg>
+        </div>
+        <button class="bg-blue-600 text-white px-3 py-2 rounded-2xl fond-medium hover:shadow-md/30">Sign in</button>
+    </div>
+
+    <div class="flex justify-center">
+        <img class="w-1/2 md:w-1/5" src="./images/google.png" alt="">
+    </div>
+
+    <div class="flex justify-center hover:drop-shadow ">
+        <div class="flex justify-around border border-gray-300 p-1.5 items-center rounded-full space-x-4 w-full mx-5 md:w-1/2">
+            <img class="w-5 h-5 grayscale opacity-50" src="./images/googling.png" alt="">
+            <div class="w-full">
+            <input id="inputtxt" class="outline-0 w-full" type="text">
+            </div>
+            <img  class="w-8 h-8" src="./images/google-voice.png" alt="">
+            <svg class="w-10 h-8" xmlns:xlink="http://www.w3.org/1999/xlink" class="Gdd5U" focusable="false" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg" width="192"  height="192" ><rect fill="none" height="192" width="192"></rect><g><circle fill="#34A853" cx="144.07" cy="144" r="16"></circle><circle fill="#4285F4" cx="96.07" cy="104" r="24"></circle><path fill="#EA4335" d="M24,135.2c0,18.11,14.69,32.8,32.8,32.8H96v-16l-40.1-0.1c-8.8,0-15.9-8.19-15.9-17.9v-18H24V135.2z"></path><path fill="#FBBC05" d="M168,72.8c0-18.11-14.69-32.8-32.8-32.8H116l20,16c8.8,0,16,8.29,16,18v30h16V72.8z"></path><path fill="#4285F4" d="M112,24l-32,0L68,40H56.8C38.69,40,24,54.69,24,72.8V92h16V74c0-9.71,7.2-18,16-18h80L112,24z"></path></g></svg>
+        </div>
+    </div>
+
+    <div id="trending" class="hidden flex justify-center">
+        <div class="w-full md:w-1/2 mx-5 shadow">
+           <div class="p-3">
+            <span class="text-gray-500">Trending Searches</span>
+           </div>
+           <ul>
+            <li class="flex p-2 space-x-4 items-center hover:bg-gray-100">
+                <svg class="w-5 h-5 fill-gray-400" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.92,6.62a1,1,0,0,0-.54-.54A1,1,0,0,0,21,6H16a1,1,0,0,0,0,2h2.59L13,13.59l-3.29-3.3a1,1,0,0,0-1.42,0l-6,6a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0L9,12.41l3.29,3.3a1,1,0,0,0,1.42,0L20,9.41V12a1,1,0,0,0,2,0V7A1,1,0,0,0,21.92,6.62Z"/></svg>
+                <span>hamster kombat daily cipher</span>
+            </li>
+            <li class="flex p-2 space-x-4 items-center hover:bg-gray-100">
+                <svg class="w-5 h-5 fill-gray-400" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.92,6.62a1,1,0,0,0-.54-.54A1,1,0,0,0,21,6H16a1,1,0,0,0,0,2h2.59L13,13.59l-3.29-3.3a1,1,0,0,0-1.42,0l-6,6a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0L9,12.41l3.29,3.3a1,1,0,0,0,1.42,0L20,9.41V12a1,1,0,0,0,2,0V7A1,1,0,0,0,21.92,6.62Z"/></svg>
+                <span>north korean kpop</span>
+            </li>
+            <li class="flex p-2 space-x-4 items-center hover:bg-gray-100">
+                <svg class="w-5 h-5 fill-gray-400" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.92,6.62a1,1,0,0,0-.54-.54A1,1,0,0,0,21,6H16a1,1,0,0,0,0,2h2.59L13,13.59l-3.29-3.3a1,1,0,0,0-1.42,0l-6,6a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0L9,12.41l3.29,3.3a1,1,0,0,0,1.42,0L20,9.41V12a1,1,0,0,0,2,0V7A1,1,0,0,0,21.92,6.62Z"/></svg>
+                <span>delhi airport terminal 1</span>
+            </li>
+            <li class="flex p-2 space-x-4 items-center hover:bg-gray-100">
+                <svg class="w-5 h-5 fill-gray-400" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.92,6.62a1,1,0,0,0-.54-.54A1,1,0,0,0,21,6H16a1,1,0,0,0,0,2h2.59L13,13.59l-3.29-3.3a1,1,0,0,0-1.42,0l-6,6a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0L9,12.41l3.29,3.3a1,1,0,0,0,1.42,0L20,9.41V12a1,1,0,0,0,2,0V7A1,1,0,0,0,21.92,6.62Z"/></svg>
+                <span>is terminal 1 and 1d same</span>
+            </li>
+            <li class="flex p-2 space-x-4 items-center hover:bg-gray-100">
+                <svg class="w-5 h-5 fill-gray-400" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21.92,6.62a1,1,0,0,0-.54-.54A1,1,0,0,0,21,6H16a1,1,0,0,0,0,2h2.59L13,13.59l-3.29-3.3a1,1,0,0,0-1.42,0l-6,6a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0L9,12.41l3.29,3.3a1,1,0,0,0,1.42,0L20,9.41V12a1,1,0,0,0,2,0V7A1,1,0,0,0,21.92,6.62Z"/></svg>
+                <span>spicejet delhi airport contact number</span>
+            </li>
+           </ul>
+        </div>
+    </div>
+
+    <div class="flex justify-center mt-5 space-x-3">
+        <button class="bg-gray-100 p-2 hover:outline-1 hover:outline-gray-300 hover:shadow-lg  text-sm">Google Search</button>
+        <button class="bg-gray-100 p-2 hover:outline-1 hover:outline-gray-300 hover:shadow-lg  text-sm">I'm Feeling Lucky</button>
+    </div>
+
+    <div class="flex  justify-center gap-3 text-sm mx-3 mt-10 ">
+        <span class="w-40 md:w-30">Google offered in:</span>
+        <div class=" text-blue-800 flex gap-3 flex-wrap">
+           <a class="hover:underline" href="#">हिन्दी</a>
+           <a class="hover:underline" href="#">বাংলা</a>
+           <a class="hover:underline" href="#">తెలుగు</a>
+           <a class="hover:underline" href="#">मराठी</a>
+           <a class="hover:underline" href="#">தமிழ்</a>
+           <a class="hover:underline" href="#">ગુજરાતી</a>
+           <a class="hover:underline" href="#">ಕನ್ನಡ</a>
+           <a class="hover:underline" href="#">മലയാളം</a>
+           <a class="hover:underline" href="#">ਪੰਜਾਬੀ</a>
+        </div>
+    </div>
+    
+
+    <div class="fixed bottom-0 bg-gray-200 w-full p-3 text-gray-900 text-sm">
+        <div class="p-2 border-b border-gray-400">
+            <span>India</span>
+        </div>
+        <div class="p-2 flex flex-col md:flex-row md:justify-between">
+            <div class=" p-3 flex justify-center gap-5 md:flex ">
+                <span>About</span>
+                <span>Advertising</span>
+                <span>Business</span>
+                <span>How Search works</span>
+            </div>
+            <div class="p-3 flex justify-center gap-5">
+                <span>Privacy</span>
+                <span>Terms</span>
+                <span>Settings</span>
+            </div>
+        </div>
+    </div>
+
+   <script>
+        document.getElementById("inputtxt").onfocus=function(){
+            document.getElementById("trending").classList.remove("hidden")
+        }
+
+        document.getElementById("inputtxt").onblur=function(){
+            document.getElementById("trending").classList.add("hidden")
+        }
+
+       let list = document.querySelectorAll("li");
+
+       list.forEach(item => {
+       item.addEventListener("mousedown", () => {
+          let span = item.querySelector("span");  
+          document.getElementById("inputtxt").value = span.textContent;
+         });
+       });
+
+    </script>
+
+</body>
+</html>
